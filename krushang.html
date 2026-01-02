@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASHIRWAD Hotel</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #1e293b;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Banner */
+.banner {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1566073771259-6a8506099945');
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.banner h2 {
+  font-size: 40px;
+}
+
+.banner p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.discount {
+  background: #22c55e;
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+/* Section */
+section {
+  padding: 50px 30px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+/* Rooms */
+.rooms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.room-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.available {
+  color: white;
+  background: #22c55e;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+.booked {
+  color: white;
+  background: #ef4444;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+/* Food */
+.food-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.food-card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.food-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Floors */
+.floors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.floor {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+.contact {
+  text-align: center;
+}
+
+iframe {
+  width: 100%;
+  height: 300px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+/* Footer */
+footer {
+  background: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+  nav {
+    margin-top: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ASHIRWAD Hotel</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#food">Food</a>
+    <a href="#floors">Floors</a>
+    <a href="#offers">Offers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Home -->
+<div class="banner" id="home">
+  <div>
+    <h2>Welcome to ASHIRWAD Hotel</h2>
+    <p>Luxury, Comfort & Premium Hospitality</p>
+    <div class="discount">Weekend Offer: 10–15% OFF</div>
+  </div>
+</div>
+
+<!-- Rooms -->
+<section id="rooms">
+  <h2 class="section-title">Room Booking</h2>
+  <div class="rooms">
+    <div class="room-card">
+      <h3>Normal Room</h3>
+      <p>Single Bed</p>
+      <span class="available">Available</span>
+    </div>
+    <div class="room-card">
+      <h3>Medium Room</h3>
+      <p>Double Bed</p>
+      <span class="booked">Booked</span>
+    </div>
+    <div class="room-card">
+      <h3>King Room</h3>
+      <p>Double Bed</p>
+      <span class="available">Available</span>
+    </div>
+  </div>
+</section>
+
+<!-- Food -->
+<section id="food">
+  <h2 class="section-title">Food & Restaurant</h2>
+  <div class="food-menu">
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+      <h4>Italian</h4>
+      <p>₹450</p>
+    </div>
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1601924582975-7aa61f4f8e9b">
+      <h4>Mexican</h4>
+      <p>₹400</p>
+    </div>
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0">
+      <h4>Indian</h4>
+      <p>₹350</p>
+    </div>
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1553621042-f6e147245754">
+      <h4>Chinese</h4>
+      <p>₹380</p>
+    </div>
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e">
+      <h4>Continental</h4>
+      <p>₹500</p>
+    </div>
+  </div>
+</section>
+
+<!-- Floors -->
+<section id="floors">
+  <h2 class="section-title">Hotel Floors</h2>
+  <div class="floors">
+    <div class="floor"><strong>Floor 1</strong><br><span class="available">Available</span></div>
+    <div class="floor"><strong>Floor 2</strong><br><span class="booked">Booked</span></div>
+    <div class="floor"><strong>Floor 3</strong><br><span class="available">Available</span></div>
+    <div class="floor"><strong>Floor 4</strong><br><span class="available">Available</span></div>
+    <div class="floor"><strong>Floor 5</strong><br><span class="booked">Booked</span></div>
+    <div class="floor"><strong>Floor 6</strong><br><span class="available">Available</span></div>
+    <div class="floor"><strong>Floor 7</strong><br><span class="available">Available</span></div>
+    <div class="floor"><strong>Floor 8</strong><br><span class="booked">Booked</span></div>
+    <div class="floor"><strong>Floor 9</strong><br><span class="available">Available</span></div>
+  </div>
+</section>
+
+<!-- Offers -->
+<section id="offers">
+  <h2 class="section-title">Offers & Discounts</h2>
+  <p style="text-align:center;">
+    🎉 Weekend Discount: <strong>10–15% OFF</strong><br>
+    🎊 Special Festive Offers Available
+  </p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <div class="contact">
+    <p><strong>Address:</strong> GH-5, Near Metro Station, Sector-16</p>
+    <p><strong>Email:</strong> info@ashirwadhotel.com</p>
+    <p><strong>Phone:</strong> +91 9XXXXXXXXX</p>
+
+    <iframe 
+      src="https://maps.google.com/maps?q=sector%2016%20metro&t=&z=13&ie=UTF8&iwloc=&output=embed">
+    </iframe>
+  </div>
+</section>
+
+<footer>
+  © 2026 ASHIRWAD Hotel | All Rights Reserved
+</footer>
+
+</body>
+</html>
